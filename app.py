@@ -174,7 +174,7 @@ app.layout = html.Div(id="body", className="e3_body", children=[
                     multi=False,
                     clearable=False)
     ]),
-    dcc.Graph(id="figure-2", className="e3_graph", style={"margin-bottom":"25px"}, figure={})
+    dcc.Graph(id="figure-2", className="e3_graph", style={"margin-bottom":"40px"}, figure={})
 ])
 
 @app.callback(
