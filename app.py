@@ -131,20 +131,20 @@ app.layout = html.Div(id="body", className="e3_body", children=[
     html.Div(className="e3_container", children=[
         html.Div(id="data_1", className="e3_children", children=[
             html.H2("Categorías", className="e3_h2"),
-            html.P(f"Promedio (Margen Neto): {round(company_wide_net_margin_baseline, 2)}%", className="e3_mean"),
+            html.P(f"Promedio (Margen neto): {round(company_wide_net_margin_baseline, 2)}%", className="e3_mean"),
             html.Ul(className="e3_ul", children=[
                 html.Li(f"Volumen de ventas ({top_volume_row['Category']}): {round(top_volume_market_share)}", className="e3_list"),
-                html.Li(f"Ingresos Brutos ({top_revenue_row['Category']}): ${top_revenue_row['TotalGrossIncome']}", className="e3_list"),
-                html.Li(f"Margen Neto ({top_efficiency_row['Category']}): {top_efficiency_row['NetMarginPercentage']}%", className="e3_list")
+                html.Li(f"Ingresos brutos ({top_revenue_row['Category']}): ${top_revenue_row['TotalGrossIncome']}", className="e3_list"),
+                html.Li(f"Margen neto ({top_efficiency_row['Category']}): {top_efficiency_row['NetMarginPercentage']}%", className="e3_list")
             ])
         ]),
         html.Div(id="data_2", className="e3_children", children=[
             html.H2("Canal de ventas", className="e3_h2"),
-            html.P(f"Promedio (Costo por Órden): ${round(company_cost_per_order_baseline, 2)}", className="e3_mean"),
+            html.P(f"Promedio (Costo por órden): ${round(company_cost_per_order_baseline, 2)}", className="e3_mean"),
             html.Ul(className="e3_ul", children=[
                 html.Li(f"Volumen de órdenes ({top_regional_volume['SalesChannel']}): {top_regional_volume['TotalOrders']}", className="e3_list"),
-                html.Li(f"Ganancia Neta ({top_regional_profit['SalesChannel']}): ${top_regional_profit['NetProfit']}", className="e3_list"),
-                html.Li(f"Costo por Órden ({top_cost_efficiency['SalesChannel']}): ${round(top_cost_efficiency['CostPerOrder'], 2)}", className="e3_list")
+                html.Li(f"Ganancia neta ({top_regional_profit['SalesChannel']}): ${top_regional_profit['NetProfit']}", className="e3_list"),
+                html.Li(f"Costo por órden ({top_cost_efficiency['SalesChannel']}): ${round(top_cost_efficiency['CostPerOrder'], 2)}", className="e3_list")
             ])
         ]),
         html.Div(id="data_3", className="e3_children", children=[
