@@ -24,7 +24,10 @@
     margin: 0 10px
 }
 .e3_title {
+    text-align: center;
     color: white;
+    font-family:"no-roboto", sans-serif;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px  1px 0 #000, 1px  1px 0 #000;
     margin: 0;
 }
 .e3_link{
