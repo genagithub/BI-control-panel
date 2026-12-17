@@ -65,7 +65,7 @@
     align-items: center;
     flex-direction: column;
 }
-.e3_title H2{
+h2.e3_title {
     font-size:2em;
     text-align: center;
     color: white;
