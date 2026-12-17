@@ -114,7 +114,10 @@ app = dash.Dash(__name__)
 server = app.server
 
 app.layout = html.Div(id="body", className="e3_body", children=[
-    html.A(href="https://github.com/genagithub/proyecto-3/blob/main/README.md", children=[html.H1("Panel de control financiero mensual - AdventureWorks", className="e3_title", style={"margin-bottom":"50px"})]),
+        html.Div(id="div_title", className="e3_div_title", children=[
+        html.H1("Panel de control financiero mensual - AdventureWorks", id="title", className="e3_title"), 
+        html.Span("—", className="e3_span"), 
+        html.A("Documentación📖", href=""https://github.com/genagithub/BI-control-panel/blob/main/README.md", target="_blank", id="link", className="e3_link")]),
     html.Div(id="dropdown_div", className="e3_div_dropdown", children=[
             dcc.Dropdown(id="dropdown", className="e3_dropdown", style={"position":"absolute","top":"0","left":"0"},
                         options = [
