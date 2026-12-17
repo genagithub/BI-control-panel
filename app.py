@@ -129,8 +129,8 @@ app.layout = html.Div(id="body", className="e3_body", children=[
                         multi=False,
                         clearable=False)
     ]),
-    dcc.Graph(id="figure-1", className="e3_graph", style={"margin-bottom":"40px"}, figure={}),
-    html.H2("Palancas de negocio", className="e3_title"),
+    dcc.Graph(id="figure-1", className="e3_graph", style={"margin-bottom":"50px"}, figure={}),
+    html.H2("Palancas de negocio", id="title_2", className="e3_title"),
     html.Div(className="e3_container", children=[
         html.Div(id="data_1", className="e3_children", children=[
             html.H2("Categorías", className="e3_h2"),
