@@ -65,13 +65,13 @@
     align-items: center;
     flex-direction: column;
 }
-H2{
+.e3_title H2{
     font-size:2em;
     text-align: center;
     color: white;
     font-family:"no-roboto", sans-serif;
     text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px  1px 0 #000, 1px  1px 0 #000;
-    margin-top: 50px;
+    margin-top: 75px;
 }
 .e3_list{
     font-size:1em;
