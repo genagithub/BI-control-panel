@@ -54,7 +54,7 @@
     align-items: center;
 }
 .e3_children {
-    height: 200px;
+    height: 220px;
     width: 500px;
     background-color: white;
     margin: 0 25px;
@@ -80,7 +80,7 @@ h2.e3_title {
     font-size:1em;
     font-family:'no-roboto',sans-serif;
     font-weight: 600;
-    margin: 3px 10px 10px 0;
+    margin: 3px 10px 0 0;
 }
 .e3_mean{
     font-size:1.1em;
