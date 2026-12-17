@@ -73,10 +73,13 @@ h2.e3_title {
     text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px  1px 0 #000, 1px  1px 0 #000;
     margin-top: 75px;
 }
+.e3_h2{
+  font-weight:bold;
+}
 .e3_list{
     font-size:1em;
     font-family:'no-roboto',sans-serif;
-    font-weight: bold;
+    font-weight: 600;
     margin: 3px 10px 0 0;
 }
 .e3_mean{
